@@ -51,3 +51,7 @@ Vous pouvez aussi ouvrir le fichier `main.c` dans Code::Blocks et lancer la comp
 ## À propos
 
 Le projet a été réalisé dans le cadre du module ASD1 en C. Le rapport décrit la démarche, les fonctions et les règles des deux jeux.
+
+##Utilisation de l’IA
+
+J’ai conçu et développé ce projet. J’ai utilisé l’IA pour m’aider à corriger certains bugs et à comprendre de nouveaux concepts en C. Il s’agit de mon premier projet dans ce langage.
